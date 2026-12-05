@@ -1,5 +1,7 @@
 # Siont
 
+![tests](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/siontcms/siontcms/main/badges/tests.json) ![coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/siontcms/siontcms/main/badges/coverage.json) [![version](https://img.shields.io/docker/v/siontcms/siont?sort=semver)](https://hub.docker.com/r/siontcms/siont) [![npm](https://img.shields.io/npm/v/@siont/client)](https://www.npmjs.com/package/@siont/client) [![pulls](https://img.shields.io/docker/pulls/siontcms/siont)](https://hub.docker.com/r/siontcms/siont)
+
 Siont is a headless CMS you host yourself, built for developers and teams who deliver content to websites and apps. Content lives in trees, and people and AI agents work through the same typed interfaces.
 
 ## Quick start
